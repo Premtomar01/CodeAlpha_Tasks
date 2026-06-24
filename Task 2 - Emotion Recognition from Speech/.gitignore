@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+.venv/
+env/
+venv/
+ENV/
+
+# TensorFlow / ML
+*.h5
+*.npy
+*.pkl
+models/emotion_model.h5
+models/emotion_labels.json
+
+# Audio datasets
+data/
+*.wav
+*.mp3
+
+# Streamlit / Frontend
+.streamlit/
+*.log
+
+# OS & IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
